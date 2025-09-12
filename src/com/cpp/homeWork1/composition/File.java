@@ -28,7 +28,7 @@ public class File {
      * @return fileName of the file.
      */
     public String getFileName() {
-        return fileName;
+        return this.fileName;
     }
 
     /**
