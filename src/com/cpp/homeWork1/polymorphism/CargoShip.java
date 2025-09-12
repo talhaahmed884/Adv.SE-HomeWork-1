@@ -31,7 +31,7 @@ public class CargoShip extends Ship {
      * @return maxCargoCapacity of a CargoShip.
      */
     public int getCargoCapacity() {
-        return maxCargoCapacity;
+        return this.maxCargoCapacity;
     }
 
     /**
@@ -47,8 +47,7 @@ public class CargoShip extends Ship {
      * display ship's name, built year, and max cargo capacity on separate lines respectively.
      */
     public void print() {
-        System.out.println("Ship name: " + this.getName());
-        System.out.println("Ship built year: " + this.getBuiltYear());
+        super.print();
         System.out.printf("Max Cargo Capacity: %d ton\n", this.maxCargoCapacity);
     }
 }

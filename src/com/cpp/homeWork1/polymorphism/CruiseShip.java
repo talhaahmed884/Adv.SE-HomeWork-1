@@ -47,8 +47,7 @@ public class CruiseShip extends Ship {
      * display ship's name, built year, and max passenger capacity on separate lines respectively.
      */
     public void print() {
-        System.out.println("Ship name: " + this.getName());
-        System.out.println("Ship built year: " + this.getBuiltYear());
+        super.print();
         System.out.println("Max Passengers Capacity: " + this.maxPassengersCapacity);
     }
 }
