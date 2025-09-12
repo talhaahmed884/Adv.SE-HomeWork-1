@@ -39,7 +39,7 @@ public class VendorInvoice implements Payable {
      * @return vendorName on a vendor invoice.
      */
     public String getVendorName() {
-        return vendorName;
+        return this.vendorName;
     }
 
     /**
@@ -57,7 +57,7 @@ public class VendorInvoice implements Payable {
      * @return invoiceNumber on a vendor invoice.
      */
     public String getInvoiceNumber() {
-        return invoiceNumber;
+        return this.invoiceNumber;
     }
 
     /**
